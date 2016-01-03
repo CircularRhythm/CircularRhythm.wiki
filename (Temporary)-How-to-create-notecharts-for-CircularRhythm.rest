@@ -1,0 +1,38 @@
+Since CircularRhythm has its own game mode and does not fully support bmson 1.0.0, you have to pay attention to following when you create notecharts.
+
+* ``version`` **MUST** be ``1.0.0``.
+
+  * Legacy bmson (without ``version`` field) is *unsupported*.
+
+* ``info.mode_hint`` **MUST** be ``circularrhythm-single`` or ``circularrhythm-double``.
+
+  * ``beat-7k`` , ``popn-9k`` , ... are *unsupported*.
+
+* Currently CircularRhythm does **NOT** support some bmson fields:
+
+  * ``info.judge_rank``
+  * ``info.total``
+  * ``info.back_image``
+  * ``info.eyecatch_image``
+  * ``info.banner_image``
+  * ``info.preview_music``
+  * ``info.resolution``
+
+    * Fixed to default value: ``240`` .
+
+  * ``bga``
+
+* ``lines`` **MUST NOT** be empty or ``null`` , ``undefined`` .
+* ``StopEvent.duration`` is measured in *milliseconds* , **NOT** *pulses* .
+* `Layered Notes`_ is **NOT** supported yet.
+* CircularRhythm supports following sound formats: WAV and OGG.
+
+====
+
+* If you set ``info.mode_hint`` to ``circularrhythm-single`` , normal lanes are ``x: 1 - 4`` (1 is the most inside of the circle) and special lane is ``x: 5`` .
+* If you set ``info.mode_hint`` to ``circularrhythm-single`` , left-side lanes are ``x: 1 - 4`` , right-side lanes are ``x: 5 - 8`` , and special lane is ``x: 9`` .
+
+If you find an unexpected behavior other than listed in this page, please create an issue or mention to `@suitougreentea`_ in Twitter.
+
+.. _`Layered Notes`: http://bmson-spec.readthedocs.org/en/master/doc/index.html#layered-notes
+.. _`@suitougreentea`: https://twitter.com/suitougreentea
