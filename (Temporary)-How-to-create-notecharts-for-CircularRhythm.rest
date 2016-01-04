@@ -1,5 +1,7 @@
 Since CircularRhythm has its own game mode and does not fully support bmson 1.0.0, you have to pay attention to following when you create notecharts.
 
+* **Your own chart can be played by dropping a bmson directory in music select screen.**
+
 * ``version`` **MUST** be ``1.0.0``.
 
   * Legacy bmson (without ``version`` field) is *unsupported*.
