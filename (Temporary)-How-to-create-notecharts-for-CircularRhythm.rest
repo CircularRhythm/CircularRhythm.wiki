@@ -32,7 +32,7 @@ Since CircularRhythm has its own game mode and does not fully support bmson 1.0.
 ====
 
 * If you set ``info.mode_hint`` to ``circularrhythm-single`` , normal lanes are ``x: 1 - 4`` (1 is the most inside of the circle) and special lane is ``x: 5`` .
-* If you set ``info.mode_hint`` to ``circularrhythm-single`` , left-side lanes are ``x: 1 - 4`` , right-side lanes are ``x: 5 - 8`` , and special lane is ``x: 9`` .
+* If you set ``info.mode_hint`` to ``circularrhythm-double`` , left-side lanes are ``x: 1 - 4`` , right-side lanes are ``x: 5 - 8`` , and special lane is ``x: 9`` .
 
 If you find an unexpected behavior other than listed in this page, please create an issue or mention to `@suitougreentea`_ in Twitter.
 
