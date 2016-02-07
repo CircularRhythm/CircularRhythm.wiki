@@ -36,8 +36,7 @@ Since CircularRhythm has its own game mode and does not fully support bmson 1.0.
 
 If you find an unexpected behavior other than listed in this page, please create an issue or mention to `@suitougreentea`_ in Twitter.
 
-**Currently known issue(s)**: `#12`_
+**Currently known issue(s)**:
 
 .. _`Layered Notes`: http://bmson-spec.readthedocs.org/en/master/doc/index.html#layered-notes
 .. _`@suitougreentea`: https://twitter.com/suitougreentea
-.. _`#12`: https://github.com/CircularRhythm/CircularRhythm/issues/12
